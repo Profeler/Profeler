@@ -57,13 +57,7 @@ translation, and IT.
 
 ## Portfolio
 
-| Project | Description |
-|---|---|
-| [Test Cases](YOUR_LINK) | Functional test documentation |
-| [Bug Reports](YOUR_LINK) | Defect reporting examples |
-| [API Testing](YOUR_LINK) | Postman collections |
-| [SQL Practice](YOUR_LINK) | Database queries |
-| [Checklists](YOUR_LINK) | Testing checklists |
+[![Portfolio](https://img.shields.io/badge/QA_PORTFOLIO-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/USERNAME/qa-portfolio)
 
 ---
 
