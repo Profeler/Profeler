@@ -1,4 +1,6 @@
-
+<p align="center">
+  <img src="./banner.png" width="100%" alt="Profile banner">
+</p>
 <h1 align="center">Felix Ushakov</h1>
 
 <h3 align="center">
